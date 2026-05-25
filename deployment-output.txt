@@ -1,0 +1,251 @@
+{
+  "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Resources/deployments/azuredeploy",
+  "location": null,
+  "name": "azuredeploy",
+  "properties": {
+    "correlationId": "cb24a0fc-be55-4d9f-8f95-83a672255919",
+    "debugSetting": null,
+    "dependencies": [
+      {
+        "dependsOn": [
+          {
+            "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/networkSecurityGroups/myfirstvm-nsg",
+            "resourceGroup": "IaCResourceGroup",
+            "resourceName": "myfirstvm-nsg",
+            "resourceType": "Microsoft.Network/networkSecurityGroups"
+          }
+        ],
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/virtualNetworks/myfirstvm-vnet",
+        "resourceGroup": "IaCResourceGroup",
+        "resourceName": "myfirstvm-vnet",
+        "resourceType": "Microsoft.Network/virtualNetworks"
+      },
+      {
+        "dependsOn": [
+          {
+            "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/virtualNetworks/myfirstvm-vnet",
+            "resourceGroup": "IaCResourceGroup",
+            "resourceName": "myfirstvm-vnet",
+            "resourceType": "Microsoft.Network/virtualNetworks"
+          },
+          {
+            "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/publicIpAddresses/myfirstvm-publicip",
+            "resourceGroup": "IaCResourceGroup",
+            "resourceName": "myfirstvm-publicip",
+            "resourceType": "Microsoft.Network/publicIpAddresses"
+          }
+        ],
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/networkInterfaces/myfirstvm-nic",
+        "resourceGroup": "IaCResourceGroup",
+        "resourceName": "myfirstvm-nic",
+        "resourceType": "Microsoft.Network/networkInterfaces"
+      },
+      {
+        "dependsOn": [
+          {
+            "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/networkInterfaces/myfirstvm-nic",
+            "resourceGroup": "IaCResourceGroup",
+            "resourceName": "myfirstvm-nic",
+            "resourceType": "Microsoft.Network/networkInterfaces"
+          }
+        ],
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Compute/virtualMachines/myfirstvm",
+        "resourceGroup": "IaCResourceGroup",
+        "resourceName": "myfirstvm",
+        "resourceType": "Microsoft.Compute/virtualMachines"
+      }
+    ],
+    "diagnostics": null,
+    "duration": "PT56.2203787S",
+    "error": null,
+    "extensions": [],
+    "mode": "Incremental",
+    "onErrorDeployment": null,
+    "outputResources": [
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Compute/virtualMachines/myfirstvm",
+        "identifiers": null,
+        "resourceGroup": "IaCResourceGroup",
+        "resourceType": "Microsoft.Compute/virtualMachines"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/networkInterfaces/myfirstvm-nic",
+        "identifiers": null,
+        "resourceGroup": "IaCResourceGroup",
+        "resourceType": "Microsoft.Network/networkInterfaces"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/networkSecurityGroups/myfirstvm-nsg",
+        "identifiers": null,
+        "resourceGroup": "IaCResourceGroup",
+        "resourceType": "Microsoft.Network/networkSecurityGroups"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/publicIpAddresses/myfirstvm-publicip",
+        "identifiers": null,
+        "resourceGroup": "IaCResourceGroup",
+        "resourceType": "Microsoft.Network/publicIpAddresses"
+      },
+      {
+        "apiVersion": null,
+        "extension": null,
+        "id": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Network/virtualNetworks/myfirstvm-vnet",
+        "identifiers": null,
+        "resourceGroup": "IaCResourceGroup",
+        "resourceType": "Microsoft.Network/virtualNetworks"
+      }
+    ],
+    "outputs": {
+      "publicIpAddress": {
+        "type": "String",
+        "value": "102.133.224.122"
+      },
+      "sshCommand": {
+        "type": "String",
+        "value": "ssh azureuser@102.133.224.122"
+      },
+      "vmResourceId": {
+        "type": "String",
+        "value": "/subscriptions/44775d62-40f7-4fa3-9e7d-6dd7b7c5532d/resourceGroups/IaCResourceGroup/providers/Microsoft.Compute/virtualMachines/myfirstvm"
+      }
+    },
+    "parameters": {
+      "adminPublicKey": {
+        "type": "String",
+        "value": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDF2R00r2qvGmpo9D0IBowTFKwAM7C8yy/ZM6gQSfSU+99tvkPBK5ZarcNi3yitd6lbYXFrwyM8uoWpiNrW6nAxZhgCBONOJDp2C6DJzY5drZpQt2hgN3S3cSrp4xIGqsiEvMoT9r7cjTlRVIXlbOHrfo+lp3i7V2MWHKus1ioDFoGy5iqD2VuXx1zNRsc+UwI29cWt/HKQR3SYmvbB/OHGtOOgTztK8GcGaInqPJyuRAp2C31/p3Fpb1kDcWuooAp3ZEey2Ka1RN9OaeXAJIwiw/RqltNNW9Bisbs4OptjJQ9cIZbK0yWWBpdheU9b3fjyBfSz1ddSGtCvKxhWIQlJ hp@sensi012"
+      },
+      "adminUsername": {
+        "type": "String",
+        "value": "azureuser"
+      },
+      "location": {
+        "type": "String",
+        "value": "southafricanorth"
+      },
+      "subnetAddressPrefix": {
+        "type": "String",
+        "value": "10.0.1.0/24"
+      },
+      "vmName": {
+        "type": "String",
+        "value": "myfirstvm"
+      },
+      "vmSize": {
+        "type": "String",
+        "value": "Standard_D2s_v3"
+      },
+      "vnetAddressPrefix": {
+        "type": "String",
+        "value": "10.0.0.0/16"
+      }
+    },
+    "parametersLink": null,
+    "providers": [
+      {
+        "id": null,
+        "namespace": "Microsoft.Network",
+        "providerAuthorizationConsentState": null,
+        "registrationPolicy": null,
+        "registrationState": null,
+        "resourceTypes": [
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "southafricanorth"
+            ],
+            "properties": null,
+            "resourceType": "networkSecurityGroups",
+            "zoneMappings": null
+          },
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "southafricanorth"
+            ],
+            "properties": null,
+            "resourceType": "virtualNetworks",
+            "zoneMappings": null
+          },
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "southafricanorth"
+            ],
+            "properties": null,
+            "resourceType": "publicIpAddresses",
+            "zoneMappings": null
+          },
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "southafricanorth"
+            ],
+            "properties": null,
+            "resourceType": "networkInterfaces",
+            "zoneMappings": null
+          }
+        ]
+      },
+      {
+        "id": null,
+        "namespace": "Microsoft.Compute",
+        "providerAuthorizationConsentState": null,
+        "registrationPolicy": null,
+        "registrationState": null,
+        "resourceTypes": [
+          {
+            "aliases": null,
+            "apiProfiles": null,
+            "apiVersions": null,
+            "capabilities": null,
+            "defaultApiVersion": null,
+            "locationMappings": null,
+            "locations": [
+              "southafricanorth"
+            ],
+            "properties": null,
+            "resourceType": "virtualMachines",
+            "zoneMappings": null
+          }
+        ]
+      }
+    ],
+    "provisioningState": "Succeeded",
+    "templateHash": "9170052773993244587",
+    "templateLink": null,
+    "timestamp": "2026-05-25T12:31:30.523448+00:00",
+    "validatedResources": null,
+    "validationLevel": null
+  },
+  "resourceGroup": "IaCResourceGroup",
+  "tags": null,
+  "type": "Microsoft.Resources/deployments"
+}

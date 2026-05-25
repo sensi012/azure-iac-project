@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "vmName": { "value": "myfirstvm" },
+    "adminUsername": { "value": "azureuser" },
+    "adminPublicKey": { "value": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDF2R00r2qvGmpo9D0IBowTFKwAM7C8yy/ZM6gQSfSU+99tvkPBK5ZarcNi3yitd6lbYXFrwyM8uoWpiNrW6nAxZhgCBONOJDp2C6DJzY5drZpQt2hgN3S3cSrp4xIGqsiEvMoT9r7cjTlRVIXlbOHrfo+lp3i7V2MWHKus1ioDFoGy5iqD2VuXx1zNRsc+UwI29cWt/HKQR3SYmvbB/OHGtOOgTztK8GcGaInqPJyuRAp2C31/p3Fpb1kDcWuooAp3ZEey2Ka1RN9OaeXAJIwiw/RqltNNW9Bisbs4OptjJQ9cIZbK0yWWBpdheU9b3fjyBfSz1ddSGtCvKxhWIQlJ hp@sensi012" },
+    "vmSize": { "value": "Standard_D2s_v3" },
+    "location": { "value": "southafricanorth" }
+  }
+}
